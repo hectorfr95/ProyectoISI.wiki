@@ -1,0 +1,2 @@
+Se han añadido diferentes clases en función de la base de datos para poder realizar INSERT y SELECT de cada una de las identidades. 
+Este código se ha realizado con la funcionalidad dao para añadir mas abstracción al proyecto.  
