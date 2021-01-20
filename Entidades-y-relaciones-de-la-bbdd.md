@@ -16,7 +16,7 @@
 * idAlumno: es el dni del alumno que realiza este examen.
 * Path: es un String que contiene la url donde se halla el .zip de los commits.
 
-> Entidad Profesores: esta entidad se planetó al comienzo del proyecto, pero se dicidió eliminarla, ya que no era necesaria para el > > funcionamiento de la app, ya que los profesores no se identifican.
+> Entidad Profesores: esta entidad se planteó al comienzo del proyecto, pero se dicidió eliminarla, ya que no era necesaria para el > > funcionamiento de la app, ya que los profesores no se identifican.
 
 
 Este es el diagrama que estamos usando: [Diagrama bbdd de nuestra app](https://github.com/jmruizc2017/ProyectoISI/blob/master/diagrama_proyecto.dia)
