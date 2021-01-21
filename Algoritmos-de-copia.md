@@ -1,4 +1,4 @@
-###Funcionamiento general
+### Funcionamiento general
 
 ***
 
