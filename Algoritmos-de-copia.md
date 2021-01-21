@@ -1,3 +1,7 @@
+###Funcionamiento general
+
+***
+
 * Se reciben paths del servidor. Dichas rutas hacen referencia a ficheros .zip (contienen directorios .git y commits de alumnos)
 * Los ficheros .zip son descomprimidos y se obtiene un directorio .git
 * Se accede al directorio .git y se listan los commits que contiene
