@@ -10,3 +10,22 @@ Una vez iniciado este, se puede arrancar el programa [Main.java](https://github.
 * Con una periodicidad de 10 minutos, se van haciendo commits.
 * En el momento que el servidor manda la orden de final examen (mediante un GET), este programa hará un último commit y se procederá a la compresión de la carpeta .git. 
 * Finalmente, se manda el fichero .zip.
+
+***
+API con el servidor
+
+* Conexión alumno-servidor --> POST /alumno
+  - campos:
+		nombre,
+		dni,
+		idex,
+		puerto
+		
+* Conexión servidor-alumno --> GET /fin
+
+* Conexión alumno-servidor --> POST /examen
+  - campos:
+		nombre,
+		dni,
+		idex,
+		examen(zip)
