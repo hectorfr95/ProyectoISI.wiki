@@ -25,3 +25,38 @@ Contiene estas funcionalidades:
 * Un **método getFecha** que comprueba que se ha introducido correctamente la fecha de un examen mediante su identificador.
 * Y, por último, un **método que nos permite añadir a la BBDD** un objeto examen con todos sus atributos a la tabla Examenes.
 
+## **REALIZAEXAMENDAO.JAVA**
+Como hacíamos anteriormente, disponemos de unos **métodos encargados de abrir y cerrar la conexión con la BBDD y un método encargado de crear la tabla RealizaExamen** con las mismas especificaciones que los dos casos anteriores. La conexión con la BBDD se abrirá y cerrará con cada consulta.
+
+Funcionalidades disponibles: 
+* Un **método alumnos_examen** que nos lista todos los exámenes y los atributos de cada uno, esto ocurre cuando al método se le pasa un identificador de examen.
+* Un **método que nos lista todos los idAlumno de todos los alumnos que hayan realizado un examen con un mismo identificador de examen**, este último es el que pasamos al método para que nos dé esa información.
+* Un **método pathCommits** que nos lista el Path de commits de todos los alumnos que han realizado el examen con el idExamen que le pasamos al método.
+* Un **método que nos verifica el fichero zip** de cada alumno cuando le pasamos los atributos id_alumno e id_examen, una información muy útil para el servidor.
+* Un **método que nos permite insertar el objeto realizaExamen** recibido en la tabla realizaExamen de la BBDD.
+
+## **TESTS**
+Disponemos también de un archivo con una **biblioteca de tests que ponen a prueba nuestra BBDD y todos los métodos que empleamos** para, por ejemplo, insertar, guardar o retorna una lista de los atributos que solicitamos. Son los siguientes:
+
+* **CARACTERIZACIONES PARA ALUMNO:**
+> C1: Devuelve todos los alumnos de la lista de manera correcta
+> > B1.1: Tabla sin elementos (null)
+> > B1.2: Tabla con elementos
+> C2: Seleción de un alumno segun su id
+> > B2.1: Entrada id correcto, (coincidente con el de un alumno)
+> > B2.2: Entrada id incorrecto, (no coincide con el de un alumno)
+
+* **CARACTERIZACIONES PARA ALUMNO:**
+> C1: Devuelve todos los examenes de la lista de manera correcta
+> > B1.1: Tabla sin elementos (null)
+> > B1.2: Tabla con elementos
+
+> C2: Comprobar si esta un examen en la lista
+> > B2.1: Entrada id correcto.
+> > B2.2: Entrada id incorrecto.
+
+* **CARACTERIZACIONES PARA ALUMNO:**
+> C1: Seleción de un path de realizaExamen segun su id (solo uno)
+> > B1.1: Entrada id correcto
+> > B1.2: Entrada id correcto, varios paths (coincide con el de un examen)
+> > B1.3: Entrada id incorrecto, (no coincide con el de un examen)
