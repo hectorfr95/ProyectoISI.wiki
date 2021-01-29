@@ -39,24 +39,24 @@ Funcionalidades disponibles:
 Disponemos también de un archivo con una **biblioteca de tests que ponen a prueba nuestra BBDD y todos los métodos que empleamos** para, por ejemplo, insertar, guardar o retorna una lista de los atributos que solicitamos. Son los siguientes:
 
 * **CARACTERIZACIONES PARA ALUMNO:**
-* C1: Devuelve todos los alumnos de la lista de manera correcta.  
-> B1.1: Tabla sin elementos (null).  
-> B1.2: Tabla con elementos.  
-* C2: Seleción de un alumno segun su id.  
-> B2.1: Entrada id correcto, (coincidente con el de un alumno).  
-> B2.2: Entrada id incorrecto, (no coincide con el de un alumno).  
+    * C1: Devuelve todos los alumnos de la lista de manera correcta.  
+    > B1.1: Tabla sin elementos (null).  
+    > B1.2: Tabla con elementos.  
+    * C2: Seleción de un alumno segun su id.  
+    > B2.1: Entrada id correcto, (coincidente con el de un alumno).  
+    > B2.2: Entrada id incorrecto, (no coincide con el de un alumno).  
 
 * **CARACTERIZACIONES PARA ALUMNO:**
-* C1: Devuelve todos los examenes de la lista de manera correcta.  
-> B1.1: Tabla sin elementos (null).  
-> B1.2: Tabla con elementos.  
+    * C1: Devuelve todos los examenes de la lista de manera correcta.  
+    > B1.1: Tabla sin elementos (null).  
+    > B1.2: Tabla con elementos.  
 
-* C2: Comprobar si esta un examen en la lista.  
-> B2.1: Entrada id correcto.  
-> B2.2: Entrada id incorrecto.  
+    * C2: Comprobar si esta un examen en la lista.  
+    > B2.1: Entrada id correcto.  
+    > B2.2: Entrada id incorrecto.  
 
 * **CARACTERIZACIONES PARA ALUMNO:**
-* C1: Seleción de un path de realizaExamen segun su id (solo uno)  
-> B1.1: Entrada id correcto  
-> B1.2: Entrada id correcto, varios paths (coincide con el de un examen)  
-> B1.3: Entrada id incorrecto, (no coincide con el de un examen)  
+    * C1: Seleción de un path de realizaExamen segun su id (solo uno)  
+    > B1.1: Entrada id correcto  
+    > B1.2: Entrada id correcto, varios paths (coincide con el de un examen)  
+    > B1.3: Entrada id incorrecto, (no coincide con el de un examen)  
