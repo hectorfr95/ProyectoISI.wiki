@@ -40,11 +40,11 @@ Disponemos también de un archivo con una **biblioteca de tests que ponen a prue
 
 * **CARACTERIZACIONES PARA ALUMNO:**
 * C1: Devuelve todos los alumnos de la lista de manera correcta
-B1.1: Tabla sin elementos (null)
-B1.2: Tabla con elementos
+> B1.1: Tabla sin elementos (null)
+> B1.2: Tabla con elementos
 * C2: Seleción de un alumno segun su id
-B2.1: Entrada id correcto, (coincidente con el de un alumno)
-B2.2: Entrada id incorrecto, (no coincide con el de un alumno)
+> B2.1: Entrada id correcto, (coincidente con el de un alumno)
+> B2.2: Entrada id incorrecto, (no coincide con el de un alumno)
 
 * **CARACTERIZACIONES PARA ALUMNO:**
 * C1: Devuelve todos los examenes de la lista de manera correcta
