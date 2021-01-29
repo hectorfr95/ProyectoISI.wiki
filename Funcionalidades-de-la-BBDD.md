@@ -16,7 +16,7 @@ Disponemos de estas funcionalidades:
 * Podemos **insertar en la tabla Alumnos** un nuevo objeto Alumno y guardarlo con el método save.
 
 ## **EXAMENDAO.JAVA**
-**También tenemos los **métodos que abren y cierran la conexión con la BBDD y el método que crea la tabla Examenes en la BBDD (si está creada la elimina y crea una nueva). Al igual que con Alumnos, cada vez que queramos trabajar con alguno de los métodos, se abrirá y cerrará la conexión con la base de datos.
+También tenemos los **métodos que abren y cierran la conexión con la BBDD y el método que crea la tabla Examenes en la BBDD** (si está creada la elimina y crea una nueva). Al igual que con Alumnos, cada vez que queramos trabajar con alguno de los métodos, se abrirá y cerrará la conexión con la base de datos.
 
 Contiene estas funcionalidades:
 * Podremos **obtener todos los exámenes** de la tabla Examenes con el método all.
