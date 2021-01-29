@@ -56,7 +56,7 @@ Disponemos también de un archivo con una **biblioteca de tests que ponen a prue
     > B2.2: Entrada id incorrecto.  
 
 * **CARACTERIZACIONES PARA ALUMNO:**
-    * C1: Seleción de un path de realizaExamen segun su id (solo uno)  
-    > B1.1: Entrada id correcto  
-    > B1.2: Entrada id correcto, varios paths (coincide con el de un examen)  
-    > B1.3: Entrada id incorrecto, (no coincide con el de un examen)  
+    * C1: Seleción de un path de realizaExamen segun su id (solo uno).  
+    > B1.1: Entrada id correcto.   
+    > B1.2: Entrada id correcto, varios paths (coincide con el de un examen).  
+    > B1.3: Entrada id incorrecto, (no coincide con el de un examen).  
