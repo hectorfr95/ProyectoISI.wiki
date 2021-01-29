@@ -36,7 +36,8 @@ Funcionalidades disponibles:
 * Un **método que nos permite insertar el objeto realizaExamen** recibido en la tabla realizaExamen de la BBDD.
 
 ## **TESTS**
-Disponemos también de un archivo con una **biblioteca de tests que ponen a prueba nuestra BBDD y todos los métodos que empleamos** para, por ejemplo, insertar, guardar o retorna una lista de los atributos que solicitamos. Son los siguientes:
+Disponemos también de un archivo con una **biblioteca de tests que ponen a prueba nuestra BBDD y todos los métodos que empleamos** para, por ejemplo, insertar, guardar o retornar una lista de los atributos que solicitamos.  
+Son los siguientes:
 
 * **CARACTERIZACIONES PARA ALUMNO:**
     * C1: Devuelve todos los alumnos de la lista de manera correcta.  
