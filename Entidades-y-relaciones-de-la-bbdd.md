@@ -20,4 +20,4 @@
 > Entidad Profesores: esta entidad se planteó al comienzo del proyecto, pero se dicidió eliminarla, ya que no era necesaria para el > > funcionamiento de la app, ya que los profesores no se identifican.
 
 
-Este es el diagrama que estamos usando: [Diagrama bbdd de nuestra app](https://github.com/jmruizc2017/ProyectoISI/blob/master/diagrama_proyecto.dia)
+Este es el diagrama que estamos usando: [Diagrama bbdd de nuestra app](https://github.com/hectorfr95/ProyectoISI/blob/main/diagrama_proyecto.dia)
