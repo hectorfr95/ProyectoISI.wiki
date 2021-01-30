@@ -7,7 +7,7 @@
 * IP: IP del alumno, es un int.
 
 ### Entidad Exámenes: esta entidad tiene 4 atributos.
-* IdExamen: es un número aleatorio que se da al comienzo del examen, este identifiador es el que introducirán los alumnos en su formulario 
+* idExamen: es un número aleatorio que se da al comienzo del examen, este identifiador es el que introducirán los alumnos en su formulario 
 * Asigantura: es un String que añade el profesor desde el formulario antes de comenzar el examen.
 * Fecha: se inicializa con la fecha en la que se inicia el examen, es de tipo sql.Date.
 * finalExamen: este campo es un int que indica si el examen ha finalizado (1) o no (0).
