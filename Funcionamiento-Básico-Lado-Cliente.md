@@ -4,6 +4,9 @@ El proyecto funcionará una vez arrancado el servidor central ([App.java](https:
 
 ***
 Una vez iniciado este, se puede arrancar el programa [Main.java](https://github.com/jmruizc2017/ProyectoISI/blob/main/alumnos/programa_alumnos/src/main/java/urjc/isi/myapp/Main.java) con el que ocurrirá lo siguiente:
+
+Se adjunta un script de shell que crea y ejecuta el programa Main.java, sin necesidad de de ejecutar otras cosas. Será necesario darle permisos de ejecución.
+
 * Aparecerá un formulario ([Form.java](https://github.com/jmruizc2017/ProyectoISI/blob/main/alumnos/programa_alumnos/src/main/java/urjc/isi/myapp/Form.java)) en el que se introducirán nombre, dni y id del examen (se tienen que rellenar todos los campos obligatoriamente).
 * Esa información se guarda en una variable y se manda al servidor central.
 * Se crea la carpeta examen y dentro de ella el .git. Justo después, se ejecuta el commit inicial.
