@@ -8,3 +8,11 @@
 * Con los commits, se usa JGit para realizar Diff entre los mismos
 * El output de los Diff se vuelca en un fichero .txt (equivale a un informe)
 * El informe.txt se sube al servidor
+
+*Juntamos código para versión funcional del algoritmo:
+1) El grupo de Héctor nos pasa un string respuesta en el que viene el path donde se encuentran todos los zips de los alumnos y el id del examen en cuestión.
+2) A raíz de ese string nosotros accedemos al path, es decir, a la carpeta donde se encuentran todos los zips del examen. Y descomprimimos cada zip.
+3) Ahora mismo tenemos que solucionar con el grupo de Héctor y Meritxel el asunto de la obtenicon del fichero del examen de cada alumno, ya que habiendo visto la funcionalidad a la hora de hacer el examen, no tenemos claro si se habilita una parte del formulario para que los alumnos escriban, puesto que si eso no existe no se generan commits, y por lo tanto no podemos comparar ni extraer nada de ahi. En el caso de que se haga así hemos comentado por qué no mejor meter también el fichero del examen del alumno y así evitar complicaciones de sacar el fichero de los commits.
+4) Una vez que obtenemos los ficheros aplicamos nuestro algoritmo de copia para sacar un porcentaje de copia del alumno (de momento simple un porcentaje
+sin dar más explicaciones).
+5) De ese porcentaje por alumno generamos un único .txt llamado informe_"idexamen".txt con el porcentaje de copia de cada alumno y lo dejamos en la misma carpeta de donde hemos extraído el zip para que así lo cojan sin problemas el grupo de Héctor.
