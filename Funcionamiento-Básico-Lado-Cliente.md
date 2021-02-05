@@ -24,7 +24,9 @@ API con el servidor
 		idex,
 		puerto
 		
-* Conexión servidor-alumno --> GET /fin
+* Conexión alumno-servidor --> GET /fin/idEx
+  - devuelve 0 si no ha acabado el examen
+  - devuelve 1 si ha acabado el examen
 
 * Conexión alumno-servidor --> POST /examen
   - campos:
