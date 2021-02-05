@@ -27,7 +27,7 @@ API con el servidor
 * Conexión alumno-servidor --> GET /fin/idEx
   - devuelve 0 si no ha acabado el examen
   - devuelve 1 si ha acabado el examen
-
+  - La periodicidad con la que se hace la consulta a esta url es de 1 minuto
 * Conexión alumno-servidor --> POST /examen
   - campos:
 		nombre,
