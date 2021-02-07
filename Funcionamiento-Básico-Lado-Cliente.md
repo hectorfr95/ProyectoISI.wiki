@@ -15,7 +15,7 @@ Se adjunta un script de shell que crea y ejecuta el programa Main.java, sin nece
 * Finalmente, se manda el fichero .zip.
 
 ***
-API con el servidor
+## API con el servidor
 
 * Conexión alumno-servidor --> POST /alumno
   - campos:
