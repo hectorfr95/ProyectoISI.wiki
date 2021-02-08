@@ -22,6 +22,8 @@ Contiene estas funcionalidades:
 * Podremos **obtener todos los exámenes** de la tabla Examenes con el método all.
 * Un **método getAsignatura** que comprueba si la asignatura se añade correctamente cuando le pasamos un identificador de examen.
 * Un **método que comprueba que un examen con su identificador se encuentra en la BBDD**, devolverá 1 si se encuentra en la BBDD y un 0 si no lo está.
+* Un **método finalizar_examen que cambia el valor para poder dar el examen por finalizado.**
+* Un **método que devuelve el campo finalExamen, comprobar_final,** que nos devuelve ese campo finalExamen que nos permite conocer el estado del examen.
 * Un **método getFecha** que comprueba que se ha introducido correctamente la fecha de un examen mediante su identificador.
 * Y, por último, un **método que nos permite añadir a la BBDD** un objeto examen con todos sus atributos a la tabla Examenes.
 
