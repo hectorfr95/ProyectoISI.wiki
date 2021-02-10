@@ -7,7 +7,7 @@
 * Se accede al contenido descomprimido y los algoritmos procesan el texto de los ficheros, sacando por pantalla las diferencias entre cada uno de los ficheros de cada alumno. El código también es capaz de listar los commits del directorio .git y también realizar procesado de dicha información.
 * Con los ficheros de texto, se usa JGit para realizar Diff entre los mismos y averiguar diferencias y de otro modo también se usan métodos de comparación de strings que analizan los ficheros que les son pasados como argumento
 * La salida del programa principal, que por defecto se genera en la consola de Eclipse, se vuelca en un fichero .txt (equivale a un informe, que se llama output.txt)
-* El output.txt se genea en un path local en el propio servidor
+* El output.txt se genera en un path local en el propio servidor
 
 *Juntamos código para versión funcional del algoritmo:
 1) El grupo de Héctor nos pasa un string respuesta en el que viene el path donde se encuentran todos los zips de los alumnos y el id del examen en cuestión.
