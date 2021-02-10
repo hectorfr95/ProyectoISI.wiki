@@ -1,4 +1,6 @@
-*** CONEXIÓN A HEROKU/TRAVIS**
+# # # *** CONEXIÓN A HEROKU/TRAVIS**
+
+
 Cada vez que el repositorio de github se modifica automáticamente Travis lo compilara , testeara y si todo es satisfactorio lo lanzará en Heroku. 
 Abrimos el servidor ya sea en "localhost" o en "Heroku" y además nos creamos dos directorios en la carpeta raíz del proyecto:
 -Upload: Donde se almacenarán los ficheros externos.
