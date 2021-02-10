@@ -29,7 +29,7 @@ Cuando el profesor crea un examen , se insertara en la BD y los alumnos podrán 
 * post : Se reciben los .zip de los alumnos que contienen los commit y los archivo fuentes.
          Además se crea la carpeta "upload/ +Id_examen".
 
-4)/:random :
+4) /:random :
 * get : Tras comprobar que el id existe y es válido ,esta será la página donde estará el profesor mientras los alumnos realizan el examen y aquí podrá 
         controlar los alumnos que se hayan conectado.
         
