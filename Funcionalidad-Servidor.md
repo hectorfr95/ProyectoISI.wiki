@@ -12,6 +12,7 @@ Cuando se lanza por primera vez el servidor , se crea una conexión a la BD la c
 * examenDao
 * realizaExamenDao
 * alumnoDao
+
 Cuando el profesor crea un examen , se insertara en la BD y los alumnos podrán acceder al examen a través de la App mediante el id de dicho examen y tras haber rellenado los campos del formulario , es decir, que hayan hecho el registro.
 
 
