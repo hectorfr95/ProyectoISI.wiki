@@ -3,8 +3,8 @@
 
 Cada vez que el repositorio de github se modifica automáticamente Travis lo compilara , testeara y si todo es satisfactorio lo lanzará en Heroku. 
 Abrimos el servidor ya sea en "localhost" o en "Heroku" y además nos creamos dos directorios en la carpeta raíz del proyecto:
--Upload: Donde se almacenarán los ficheros externos.
--Views: Donde se almacenarán las vistas html y estilos css que serviremos a los clientes.
+* Upload: Donde se almacenarán los ficheros externos.
+* Views: Donde se almacenarán las vistas html y estilos css que serviremos a los clientes.
 
 # ** CONEXIÓN A BBDD**
 
@@ -23,7 +23,7 @@ Cuando el profesor crea un examen , se insertara en la BD y los alumnos podrán 
         Este número será utilizado por los alumnos para poder inscribirse en dicho examen.Además este recurso direccionará a una página cuya URL contiene 
         el id para hacer más seguro el cierre del examen.
 2) /alumno:
-*post : Aquí es donde se van a recoger los datos de los alumnos registrados y se inscribirá en la BD.
+* post : Aquí es donde se van a recoger los datos de los alumnos registrados y se inscribirá en la BD.
 3) /examen:
 * post : Se reciben los .zip de los alumnos que contienen los commit y los archivo fuentes.
          Además se crea la carpeta "upload/ +Id_examen".
@@ -39,7 +39,7 @@ Cuando el profesor crea un examen , se insertara en la BD y los alumnos podrán 
         Gracias al botón de actualizar, podremos ver si se han recibido todos correctamente o no.
 6) /:random/algoritmo :
 
-*get : Aquí se ejecutará el algoritmo para comprobar la funcionalidad de la aplicación
+* get : Aquí se ejecutará el algoritmo para comprobar la funcionalidad de la aplicación
 
 7) /:random/informe.txt:
 
