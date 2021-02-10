@@ -18,6 +18,12 @@ Cuando el profesor crea un examen , se insertara en la BD y los alumnos podrán 
  # ** API DEL SERVIDOR **
 
 1)Página principal --> /profesor:
-* get:
-* post:
- 
+* get : En esta página mostraremos los exámenes creados y le dará la opción al profesor de crear uno nuevo introduciendo la asignatura en el formulario.
+* post : Se generará un número aleatorio , comprobando antes que no este ya creado , para el id del examen.
+        Este número será utilizado por los alumnos para poder inscribirse en dicho examen.Además este recurso direccionará a una página cuya URL contiene 
+        el id para hacer más seguro el cierre del examen.
+2) /alumno:
+*post : Aquí es donde se van a recoger los datos de los alumnos registrados y se inscribirá en la BD.
+3) /examen:
+* get :
+4)/random :
