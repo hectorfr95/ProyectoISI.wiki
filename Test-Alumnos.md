@@ -20,14 +20,18 @@ C4: Primer Commit
 
 > B4.2: Primer commit incorrecto
 
-### Fichero [HttpTest.java](https://github.com/hectorfr95/ProyectoISI/blob/main/alumnos/programa_alumnos/src/test/java/urjc/isi/myapp/HttpTests.java):
+C5: Test Commits
+> B5.1: Correcto (Hace 2 commits en 2 minutos y medio)
 
-C5: Respuesta GET
-> B5.1: 1
+> B5.2: Fallo (No son 2 commits en 2 minutos y medio)
 
-> B5.2: 0
+C6: Respuesta GET
+> B6.1: 1 (Finaliza el examen y se crea zip)
+
+> B6.2: 0 (NO Finaliza el examen y hay 3 consultas con GET al server)
 	
-C6: Respuesta al POST
-> B6.1: 200
+C7: Respuesta al POST
+> B7.1: 200 (Éxito en el envío de la información del alumo)
 
-> B6.2: 404
+> B7.2: 404 (Error en el envío)
+
